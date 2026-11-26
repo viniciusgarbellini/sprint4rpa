@@ -36,7 +36,7 @@ def _output_dir() -> Path:
 
 def _flatten(value: Any) -> Any:
     """Achata listas para o CSV (o JSON preserva a estrutura original)."""
-    if isinstance(value, (list, tuple)):
+    if isinstance(value, list | tuple):
         return "; ".join(str(item) for item in value)
     if isinstance(value, dict):
         return json.dumps(value, ensure_ascii=False)

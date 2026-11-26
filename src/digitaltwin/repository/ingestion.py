@@ -27,7 +27,7 @@ def _normalize(value: Any) -> Any:
         return None
     if hasattr(value, "isoformat"):
         return value.isoformat()
-    if isinstance(value, (int, float)) or type(value).__name__ == "Decimal":
+    if isinstance(value, int | float) or type(value).__name__ == "Decimal":
         return round(float(value), 4)
     return value
 

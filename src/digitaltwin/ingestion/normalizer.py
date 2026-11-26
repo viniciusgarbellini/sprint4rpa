@@ -69,7 +69,7 @@ def parse_timestamp(value: Any) -> datetime:
     """Aceita ISO 8601 string ou epoch (s/ms) e devolve datetime tz-aware UTC."""
     if isinstance(value, datetime):
         return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
-    if isinstance(value, (int, float)):
+    if isinstance(value, int | float):
         # Heurística: se > 1e12, é em milissegundos
         ts = float(value)
         if ts > 1e12:

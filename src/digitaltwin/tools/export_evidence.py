@@ -36,7 +36,7 @@ def _table(rows: list[dict[str, Any]], columns: list[str] | None = None,
 
     def cell(value: Any) -> str:
         text = json.dumps(value, ensure_ascii=False, default=str) if isinstance(
-            value, (dict, list)) else str(value if value is not None else "")
+            value, dict | list) else str(value if value is not None else "")
         text = text.replace("\n", " ")
         return text if len(text) <= width else text[: width - 1] + "…"
 
