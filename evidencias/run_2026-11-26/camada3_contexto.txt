@@ -1,0 +1,39 @@
+== Frescor da coleta externa (web scraping) ==
+tabela                | registros | ultima_coleta                    | modo
+----------------------+-----------+----------------------------------+-----
+thermal_classes       | 9         | 2026-11-26 04:37:04.654863+00:00 | live
+efficiency_curve      | 156       | 2026-11-26 04:37:05.692938+00:00 | live
+motor_catalog         | 5         | 2026-11-26 04:37:18.861433+00:00 | live
+troubleshooting_guide | 6         | 2026-11-26 04:37:20.928941+00:00 | live
+
+== Catálogo do fabricante (limites operacionais) ==
+model       | manufacturer | temp_alarm_c | temp_trip_c | vibration_alert_mm_s | vibration_critical_mm_s | source_url                                     | scrape_mode
+------------+--------------+--------------+-------------+----------------------+-------------------------+------------------------------------------------+------------
+GA-160      | Atlas Copco  | 85.0         | 100.0       | 4.50                 | 7.10                    | http://localhost:8000/modelos/ga-160.html      | live       
+M3BP 200    | ABB          | 80.0         | 95.0        | 4.50                 | 7.10                    | http://localhost:8000/modelos/m3bp-200.html    | live       
+SIMOTICS GP | Siemens      | 80.0         | 95.0        | 4.50                 | 7.10                    | http://localhost:8000/modelos/simotics-gp.html | live       
+W22 IR3     | WEG          | 80.0         | 95.0        | 4.50                 | 7.10                    | http://localhost:8000/modelos/w22-ir3.html     | live       
+W22 IR4     | WEG          | 85.0         | 100.0       | 4.50                 | 7.10                    | http://localhost:8000/modelos/w22-ir4.html     | live       
+
+== Classes térmicas (IEC 60085) ==
+iec_class | old_iec_class | max_hotspot_c | source_url                                      | scrape_mode
+----------+---------------+---------------+-------------------------------------------------+------------
+90        | Y             | 90.0          | https://en.wikipedia.org/wiki/Insulation_system | live       
+105       | A             | 105.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+120       | E             | 120.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+130       | B             | 130.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+155       | F             | 155.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+180       | H             | 180.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+200       | N             | 200.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+220       | R             | 220.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+250       |               | 250.0         | https://en.wikipedia.org/wiki/Insulation_system | live       
+
+== Guia de troubleshooting ==
+code                  | priority | target_hours | symptom                                                              
+----------------------+----------+--------------+----------------------------------------------------------------------
+BAIXO_RENDIMENTO      | BAIXA    | 720          | Rendimento declarado abaixo do minimo normativo IEC 60034-30 (IE3)   
+COMPORTAMENTO_ANOMALO | MEDIA    | 48           | Desvio estatistico do padrao historico do ativo (deteccao por modelo)
+CORRENTE_ELEVADA      | ALTA     | 8            | Corrente acima da nominal vezes o fator de servico                   
+SOBREAQUECIMENTO      | ALTA     | 8            | Temperatura acima do limite de alarme                                
+TENSAO_FORA_DE_FAIXA  | MEDIA    | 48           | Tensao fora da faixa de tolerancia da IEC 60034-1 (zona A)           
+VIBRACAO_EXCESSIVA    | ALTA     | 24           | Vibracao global (RMS) fora da zona admissivel                        

@@ -1,0 +1,127 @@
+# Digital Twin de Motores — stack única da versão final (Sprint 4).
+# Até a Sprint 3 eram três stacks separadas; aqui sobe tudo de uma vez:
+#   postgres · portal (alvo do scraping) · legacy-api · sensor-sim · app (RPAs) · dashboard
+
+x-app-env: &app-env
+  POSTGRES_HOST: postgres
+  POSTGRES_PORT: 5432
+  POSTGRES_DB: ${POSTGRES_DB:-rpa_assets}
+  POSTGRES_USER: ${POSTGRES_USER:-rpa}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rpa_secret_change_me}
+  LEGACY_API_URL: http://legacy-api:8001
+  SENSOR_API_URL: http://sensor-sim:8002
+  PORTAL_BASE_URL: http://portal:8000
+  SCRAPING_MODE: ${SCRAPING_MODE:-auto}
+  ML_CONTAMINATION: ${ML_CONTAMINATION:-0.01}
+  CONFIRM_WINDOW: ${CONFIRM_WINDOW:-3}
+  CONFIRM_HITS: ${CONFIRM_HITS:-2}
+  ALERT_ESCALATION_MINUTES: ${ALERT_ESCALATION_MINUTES:-30}
+  NOTIFY_WEBHOOK_URL: ${NOTIFY_WEBHOOK_URL:-}
+  AUTH_USERS: ${AUTH_USERS:-}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  LOG_FORMAT: json
+
+services:
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: dt_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-rpa_assets}
+      POSTGRES_USER: ${POSTGRES_USER:-rpa}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rpa_secret_change_me}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rpa} -d ${POSTGRES_DB:-rpa_assets}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  # Portal técnico do fabricante — alvo de navegação do robô de scraping (Sprint 3).
+  portal:
+    image: python:3.12-slim
+    container_name: dt_portal
+    working_dir: /site
+    volumes:
+      - ./portal/site:/site:ro
+    command: ["python", "-m", "http.server", "8000", "--bind", "0.0.0.0"]
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request;urllib.request.urlopen('http://localhost:8000/index.html')\""]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  # Sistema legado de manutenção (cadastro mestre + medições) — Sprint 1.
+  legacy-api:
+    build: ./services/legacy_api
+    container_name: dt_legacy_api
+    environment:
+      LEGACY_API_PORT: 8001
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/healthz')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Sensores IoT simulados, com injeção de falhas progressivas — Sprint 1 → 4.
+  sensor-sim:
+    build: ./services/sensor_simulator
+    container_name: dt_sensor_sim
+    environment:
+      SENSOR_API_PORT: 8002
+      SENSOR_PERIOD_S: ${SENSOR_PERIOD_S:-10}
+    ports:
+      - "8002:8002"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/healthz')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Orquestrador único: as 10 RPAs das quatro camadas.
+  app:
+    build: .
+    container_name: dt_app
+    depends_on:
+      postgres: {condition: service_healthy}
+      portal: {condition: service_healthy}
+      legacy-api: {condition: service_healthy}
+      sensor-sim: {condition: service_healthy}
+    environment: *app-env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+      - ./evidencias:/app/evidencias
+    command: ["python", "-m", "digitaltwin.main", "run"]
+    restart: unless-stopped
+
+  # Interface operacional única (Streamlit).
+  dashboard:
+    build: .
+    container_name: dt_dashboard
+    depends_on:
+      postgres: {condition: service_healthy}
+    environment: *app-env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    command: ["streamlit", "run", "src/digitaltwin/app/streamlit_app.py",
+              "--server.port=8501", "--server.address=0.0.0.0", "--server.headless=true"]
+    restart: unless-stopped
+
+volumes:
+  pg_data:

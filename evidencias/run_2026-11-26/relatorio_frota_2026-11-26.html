@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatório da frota — 26/11/2026</title>
+<style>
+ body{font-family:system-ui,Segoe UI,Roboto,sans-serif;margin:32px;color:#1f2328;max-width:1100px}
+ h1{margin:0 0 4px} h2{margin-top:32px;border-bottom:1px solid #d0d7de;padding-bottom:4px}
+ .muted{color:#656d76} .row{display:flex;gap:12px;flex-wrap:wrap}
+ .card,.kpi{border:1px solid #d0d7de;border-radius:8px;padding:12px 16px;min-width:150px}
+ .card span,.kpi span{display:block;font-size:13px;color:#656d76}
+ .card strong{font-size:28px} .kpi strong{font-size:20px}
+ table{border-collapse:collapse;width:100%;font-size:13px}
+ th,td{border-bottom:1px solid #d0d7de;padding:6px 8px;text-align:left;vertical-align:top}
+ th{background:#f6f8fa} .empty{color:#656d76;font-style:italic}
+</style></head><body>
+<h1>Relatório da frota de motores</h1>
+<p class="muted">Gerado automaticamente em 26/11/2026 04:53 UTC ·
+janela de 24 h · Digital Twin de motores industriais</p>
+<h2>Saúde dos ativos</h2><div class="row"><div class='card'><span>Operação Normal</span><strong style='color:#1a7f37'>5</strong></div><div class='card'><span>Alerta</span><strong style='color:#9a6700'>0</strong></div><div class='card'><span>Crítico / Manutenção</span><strong style='color:#cf222e'>0</strong></div></div>
+<h2>Indicadores</h2><div class="row"><div class='kpi'><span>Ocorrências na janela</span><strong>8</strong></div><div class='kpi'><span>Críticas</span><strong>2</strong></div><div class='kpi'><span>MTTA (min)</span><strong>0.2</strong></div><div class='kpi'><span>MTTR do alerta (min)</span><strong>2.2</strong></div><div class='kpi'><span>OS abertas na janela</span><strong>2</strong></div><div class='kpi'><span>OS atrasadas agora</span><strong>0</strong></div><div class='kpi'><span>SLA cumprido (%)</span><strong>100.0</strong></div><div class='kpi'><span>Notificações entregues</span><strong>13</strong></div></div>
+<h2>Ativos</h2>
+<table><thead><tr><th>TAG</th><th>Ativo</th><th>Planta</th><th>Área</th><th>Estado</th><th>Motivo</th><th>OS ativas</th><th>Última leitura</th></tr></thead><tbody><tr><td>MTR-001</td><td>Motor Bomba Principal</td><td>Planta Sao Paulo</td><td>Bombeamento</td><td>Operação Normal</td><td>Todas as métricas dentro dos limites técnicos e do baseline.</td><td>0</td><td>26/11/2026 04:53</td></tr><tr><td>MTR-002</td><td>Motor Compressor de Ar</td><td>Planta Sao Paulo</td><td>Casa de Compressores</td><td>Operação Normal</td><td>Todas as métricas dentro dos limites técnicos e do baseline.</td><td>0</td><td>26/11/2026 04:53</td></tr><tr><td>MTR-003</td><td>Motor Esteira Linha 2</td><td>Planta Sao Paulo</td><td>Linha 2 - Conveyor</td><td>Operação Normal</td><td>Todas as métricas dentro dos limites técnicos e do baseline.</td><td>0</td><td>26/11/2026 04:53</td></tr><tr><td>MTR-004</td><td>Motor Exaustor Casa de Maquinas</td><td>Planta Sao Paulo</td><td>Casa de Maquinas - Exaustao</td><td>Operação Normal</td><td>Todas as métricas dentro dos limites técnicos e do baseline.</td><td>0</td><td>26/11/2026 04:53</td></tr><tr><td>MTR-005</td><td>Motor Bomba de Utilidades</td><td>Planta Campinas</td><td>Utilidades</td><td>Operação Normal</td><td>Todas as métricas dentro dos limites técnicos e do baseline.</td><td>0</td><td>26/11/2026 04:53</td></tr></tbody></table>
+<h2>Ocorrências ativas</h2>
+<table><thead><tr><th>TAG</th><th>Severidade</th><th>Regra</th><th>Detecção</th><th>Status</th><th>Reconhecido por</th><th>OS</th></tr></thead><tbody><tr><td>MTR-003</td><td>INFO</td><td>BAIXO_RENDIMENTO</td><td>Rendimento declarado 92.4% abaixo do mínimo IE3 de 93.6% para 22.00 kW / 4 polos (60 Hz).</td><td>OPEN</td><td>—</td><td>—</td></tr></tbody></table>
+<h2>Ordens de serviço em aberto</h2>
+<p class='empty'>Nada a reportar.</p>
+<h2>Automações (RPA) na janela</h2>
+<table><thead><tr><th>Bot</th><th>Execuções</th><th>Sucesso</th><th>Parcial</th><th>Falha</th><th>Registros OK</th><th>Duração média (ms)</th></tr></thead><tbody><tr><td>api_bot</td><td>2</td><td>2</td><td>0</td><td>0</td><td>40</td><td>14499</td></tr><tr><td>association_bot</td><td>2</td><td>2</td><td>0</td><td>0</td><td>10</td><td>498</td></tr><tr><td>event_bot</td><td>58</td><td>58</td><td>0</td><td>0</td><td>290</td><td>3125</td></tr><tr><td>file_bot</td><td>1</td><td>0</td><td>1</td><td>0</td><td>6</td><td>555</td></tr><tr><td>maintenance_bot</td><td>58</td><td>58</td><td>0</td><td>0</td><td>2</td><td>355</td></tr><tr><td>manual_bot</td><td>1</td><td>1</td><td>0</td><td>0</td><td>15</td><td>1380</td></tr><tr><td>nameplate_bot</td><td>2</td><td>2</td><td>0</td><td>0</td><td>5</td><td>188</td></tr><tr><td>scraping_bot</td><td>2</td><td>2</td><td>0</td><td>0</td><td>8</td><td>16756</td></tr><tr><td>sensor_bot</td><td>57</td><td>57</td><td>0</td><td>0</td><td>3590</td><td>10012</td></tr></tbody></table>
+<h2>Coleta por fonte</h2>
+<table><thead><tr><th>Fonte</th><th>Leituras</th><th>Qualidade média</th><th>Com flags</th><th>Última recepção</th></tr></thead><tbody><tr><td>file</td><td>6</td><td>1.000</td><td>0</td><td>26/11/2026 04:40</td></tr><tr><td>legacy_api</td><td>40</td><td>1.000</td><td>0</td><td>26/11/2026 04:36</td></tr><tr><td>manual</td><td>15</td><td>1.000</td><td>0</td><td>26/11/2026 04:40</td></tr><tr><td>seed</td><td>115</td><td>1.000</td><td>0</td><td>26/11/2026 03:36</td></tr><tr><td>sensor_iot</td><td>3590</td><td>1.000</td><td>0</td><td>26/11/2026 04:53</td></tr></tbody></table>
+</body></html>

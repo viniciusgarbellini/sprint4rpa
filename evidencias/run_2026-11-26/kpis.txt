@@ -1,0 +1,27 @@
+janela_horas: 24
+gerado_em: 2026-11-26 04:53:38.312167+00:00
+alertas: 8
+criticos: 2
+alertas_alerta: 5
+informativos: 1
+mtta_min: 0.2
+mttr_alerta_min: 2.2
+os_abertas_periodo: 2
+os_concluidas: 2
+os_ativas: 0
+os_atrasadas: 0
+sla_pct: 100.0
+mttr_os_h: 0.04
+notif_enviadas: 13
+notif_parciais: 0
+notif_falhas: 0
+notif_pendentes: 0
+
+== Ocorrências por regra ==
+rule_code             | severity | ocorrencias
+----------------------+----------+------------
+COMPORTAMENTO_ANOMALO | ALERTA   | 4          
+TENSAO_FORA_DE_FAIXA  | ALERTA   | 1          
+BAIXO_RENDIMENTO      | INFO     | 1          
+SOBREAQUECIMENTO      | CRITICO  | 1          
+VIBRACAO_EXCESSIVA    | CRITICO  | 1          

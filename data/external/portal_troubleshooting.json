@@ -1,0 +1,116 @@
+{
+  "source": "portal_troubleshooting",
+  "category": "TROUBLESHOOTING",
+  "source_url": "http://localhost:8000/suporte/troubleshooting.html",
+  "mode": "live",
+  "fetched_at": "2026-11-26T04:56:27.239760+00:00",
+  "count": 6,
+  "records": [
+    {
+      "code": "SOBREAQUECIMENTO",
+      "symptom": "Temperatura acima do limite de alarme",
+      "probable_causes": [
+        "Sobrecarga mecanica",
+        "ventilacao obstruida",
+        "tensao desequilibrada",
+        "rolamento em fim de vida",
+        "temperatura ambiente elevada"
+      ],
+      "recommended_actions": [
+        "Reduzir carga para no maximo 100% da nominal",
+        "limpar tampa defletora e aletas",
+        "medir desequilibrio de tensao entre fases",
+        "termografar mancais",
+        "reavaliar em 1 turno"
+      ],
+      "priority": "ALTA",
+      "target_hours": 8
+    },
+    {
+      "code": "VIBRACAO_EXCESSIVA",
+      "symptom": "Vibracao global (RMS) fora da zona admissivel",
+      "probable_causes": [
+        "Desalinhamento eixo-carga",
+        "desbalanceamento do rotor",
+        "folga na base e chumbadores",
+        "degradacao de rolamento",
+        "eixo empenado"
+      ],
+      "recommended_actions": [
+        "Executar analise espectral (1x, 2x e bandas de rolamento)",
+        "conferir alinhamento a laser",
+        "reapertar chumbadores",
+        "programar troca de rolamento"
+      ],
+      "priority": "ALTA",
+      "target_hours": 24
+    },
+    {
+      "code": "CORRENTE_ELEVADA",
+      "symptom": "Corrente acima da nominal vezes o fator de servico",
+      "probable_causes": [
+        "Sobrecarga do processo",
+        "rotor travado ou arrastando",
+        "barras de rotor quebradas",
+        "subtensao na alimentacao"
+      ],
+      "recommended_actions": [
+        "Conferir carga do processo",
+        "medir corrente nas 3 fases",
+        "ensaio de assinatura de corrente (MCSA)",
+        "verificar tensao de alimentacao em carga"
+      ],
+      "priority": "ALTA",
+      "target_hours": 8
+    },
+    {
+      "code": "TENSAO_FORA_DE_FAIXA",
+      "symptom": "Tensao fora da faixa de tolerancia da IEC 60034-1 (zona A)",
+      "probable_causes": [
+        "Queda de tensao no alimentador",
+        "TAP do transformador incorreto",
+        "carga desbalanceada no barramento"
+      ],
+      "recommended_actions": [
+        "Medir tensao no borne do motor sob carga",
+        "conferir TAP do transformador",
+        "avaliar bitola e comprimento do alimentador"
+      ],
+      "priority": "MEDIA",
+      "target_hours": 48
+    },
+    {
+      "code": "COMPORTAMENTO_ANOMALO",
+      "symptom": "Desvio estatistico do padrao historico do ativo (deteccao por modelo)",
+      "probable_causes": [
+        "Mudanca de regime de processo",
+        "inicio de degradacao mecanica",
+        "falha ou deriva de sensor"
+      ],
+      "recommended_actions": [
+        "Confirmar mudanca de setpoint com a operacao",
+        "comparar com ativo gemeo da mesma area",
+        "validar a calibracao do sensor",
+        "aumentar a frequencia de coleta"
+      ],
+      "priority": "MEDIA",
+      "target_hours": 48
+    },
+    {
+      "code": "BAIXO_RENDIMENTO",
+      "symptom": "Rendimento declarado abaixo do minimo normativo IEC 60034-30 (IE3)",
+      "probable_causes": [
+        "Motor de geracao anterior (IE1 ou IE2)",
+        "rebobinamento fora de especificacao",
+        "aplicacao subdimensionada"
+      ],
+      "recommended_actions": [
+        "Avaliar substituicao por motor IE3 ou IE4",
+        "calcular payback pelo custo de energia",
+        "incluir no plano de eficiencia energetica"
+      ],
+      "priority": "BAIXA",
+      "target_hours": 720
+    }
+  ]
+}

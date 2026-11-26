@@ -1,0 +1,22 @@
+== Ordens de serviço ==
+code      | asset_tag | rule_code          | priority | status    | origin     | opened_at                        | due_at                           | started_at                       | completed_at                     | condition_cleared_at             | within_sla | assigned_to | closed_by
+----------+-----------+--------------------+----------+-----------+------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+----------------------------------+------------+-------------+----------
+OS-000001 | MTR-001   | SOBREAQUECIMENTO   | ALTA     | CONCLUIDA | AUTOMATICA | 2026-11-26 04:41:43.687171+00:00 | 2026-11-26 12:41:30.157050+00:00 | 2026-11-26 04:41:44.195480+00:00 | 2026-11-26 04:44:26.596367+00:00 | 2026-11-26 04:43:47.473025+00:00 | True       | tecnico     | tecnico  
+OS-000002 | MTR-002   | VIBRACAO_EXCESSIVA | ALTA     | CONCLUIDA | AUTOMATICA | 2026-11-26 04:45:09.412863+00:00 | 2026-11-27 04:44:48.181797+00:00 | 2026-11-26 04:45:09.959746+00:00 | 2026-11-26 04:47:38.703160+00:00 | 2026-11-26 04:47:00.023327+00:00 | True       | tecnico     | tecnico  
+
+== Notificações (caixa de saída) ==
+created_at                       | event_type      | severity | asset_tag | title                                                                  | status | attempts | channels        
+---------------------------------+-----------------+----------+-----------+------------------------------------------------------------------------+--------+----------+-----------------
+2026-11-26 04:52:57.914041+00:00 | STATUS_ALTERADO | INFO     | MTR-004   | MTR-004: Alerta → Operação Normal                                      | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:51:13.990905+00:00 | STATUS_ALTERADO | ALERTA   | MTR-004   | MTR-004: Operação Normal → Alerta                                      | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:49:59.915351+00:00 | STATUS_ALTERADO | INFO     | MTR-005   | MTR-005: Alerta → Operação Normal                                      | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:47:58.156192+00:00 | STATUS_ALTERADO | ALERTA   | MTR-005   | MTR-005: Operação Normal → Alerta                                      | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:47:02.017435+00:00 | STATUS_ALTERADO | INFO     | MTR-002   | MTR-002: Crítico / Manutenção → Operação Normal                        | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:45:09.700752+00:00 | STATUS_ALTERADO | CRITICO  | MTR-002   | MTR-002: Alerta → Crítico / Manutenção                                 | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:45:09.575056+00:00 | ALERTA_CRITICO  | CRITICO  | MTR-002   | [CRÍTICO] MTR-002 — VIBRACAO_EXCESSIVA                                 | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:45:09.448230+00:00 | OS_ABERTA       | CRITICO  | MTR-002   | OS-000002 aberta — MTR-002 — Vibracao global (RMS) fora da zona admis… | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:44:44.350768+00:00 | STATUS_ALTERADO | ALERTA   | MTR-002   | MTR-002: Operação Normal → Alerta                                      | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:43:49.922646+00:00 | STATUS_ALTERADO | INFO     | MTR-001   | MTR-001: Crítico / Manutenção → Operação Normal                        | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:41:43.906018+00:00 | STATUS_ALTERADO | CRITICO  | MTR-001   | MTR-001: Operação Normal → Crítico / Manutenção                        | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:41:43.850734+00:00 | ALERTA_CRITICO  | CRITICO  | MTR-001   | [CRÍTICO] MTR-001 — SOBREAQUECIMENTO                                   | SENT   | 1        | {"outbox": "ok"}
+2026-11-26 04:41:43.725173+00:00 | OS_ABERTA       | CRITICO  | MTR-001   | OS-000001 aberta — MTR-001 — Temperatura acima do limite de alarme     | SENT   | 1        | {"outbox": "ok"}

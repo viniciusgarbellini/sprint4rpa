@@ -1,0 +1,55 @@
+{
+  "run_id": "28ef0e81-6ad9-4d15-83bc-792a4b92ed48",
+  "generated_at": "2026-11-26T04:56:29.352380+00:00",
+  "total_records": 176,
+  "sources": [
+    {
+      "source": "iec60085_thermal_classes",
+      "category": "THERMAL_CLASS",
+      "source_url": "https://en.wikipedia.org/wiki/Insulation_system",
+      "mode": "live",
+      "fetched_at": "2026-11-26T04:56:12.698482+00:00",
+      "records": 9,
+      "files": [
+        "iec60085_thermal_classes.json",
+        "iec60085_thermal_classes.csv"
+      ]
+    },
+    {
+      "source": "iec60034_efficiency",
+      "category": "EFFICIENCY",
+      "source_url": "https://en.wikipedia.org/wiki/Premium_efficiency",
+      "mode": "live",
+      "fetched_at": "2026-11-26T04:56:13.101807+00:00",
+      "records": 156,
+      "files": [
+        "iec60034_efficiency.json",
+        "iec60034_efficiency.csv"
+      ]
+    },
+    {
+      "source": "portal_catalogo",
+      "category": "CATALOG",
+      "source_url": "http://localhost:8000/index.html",
+      "mode": "live",
+      "fetched_at": "2026-11-26T04:56:14.077803+00:00",
+      "records": 5,
+      "files": [
+        "portal_catalogo.json",
+        "portal_catalogo.csv"
+      ]
+    },
+    {
+      "source": "portal_troubleshooting",
+      "category": "TROUBLESHOOTING",
+      "source_url": "http://localhost:8000/suporte/troubleshooting.html",
+      "mode": "live",
+      "fetched_at": "2026-11-26T04:56:27.239760+00:00",
+      "records": 6,
+      "files": [
+        "portal_troubleshooting.json",
+        "portal_troubleshooting.csv"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "seed": 2026,
+  "normal_readings": 1500,
+  "fault_cases": 25,
+  "configs": {
+    "regras": {
+      "contaminacao": null,
+      "taxa_alarme_falso_pct": 0.0,
+      "aberturas_falsas_por_1000": 0.0,
+      "deteccao_pct": 80.0,
+      "latencia_media_geral": 4.7,
+      "falhas": {
+        "sobreaquecimento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 10.2,
+          "latencia_max": 12,
+          "regras_que_detectaram": {
+            "SOBREAQUECIMENTO": 5
+          }
+        },
+        "rolamento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 3.8,
+          "latencia_max": 4,
+          "regras_que_detectaram": {
+            "VIBRACAO_EXCESSIVA": 5
+          }
+        },
+        "sobrecarga": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 3.8,
+          "latencia_max": 4,
+          "regras_que_detectaram": {
+            "CORRENTE_ELEVADA": 5
+          }
+        },
+        "subtensao": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "TENSAO_FORA_DE_FAIXA": 5
+          }
+        },
+        "anomalia_sutil": {
+          "detectados": 0,
+          "casos": 5,
+          "latencia_media": null,
+          "latencia_max": null,
+          "regras_que_detectaram": {}
+        }
+      }
+    },
+    "regras+baseline": {
+      "contaminacao": null,
+      "taxa_alarme_falso_pct": 0.0,
+      "aberturas_falsas_por_1000": 0.0,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.16,
+      "falhas": {
+        "sobreaquecimento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 6.2,
+          "latencia_max": 7,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "rolamento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.6,
+          "latencia_max": 2,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "sobrecarga": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "subtensao": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "TENSAO_FORA_DE_FAIXA": 5,
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "anomalia_sutil": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        }
+      }
+    },
+    "sprint3": {
+      "contaminacao": 0.05,
+      "taxa_alarme_falso_pct": 12.07,
+      "aberturas_falsas_por_1000": 102.0,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.0,
+      "falhas": {
+        "sobreaquecimento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 5.4,
+          "latencia_max": 6,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "rolamento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.6,
+          "latencia_max": 2,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "sobrecarga": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "subtensao": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "TENSAO_FORA_DE_FAIXA": 5,
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "anomalia_sutil": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        }
+      }
+    },
+    "final": {
+      "contaminacao": 0.01,
+      "taxa_alarme_falso_pct": 1.4,
+      "aberturas_falsas_por_1000": 4.7,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.4,
+      "falhas": {
+        "sobreaquecimento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 6.8,
+          "latencia_max": 8,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "rolamento": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 2.2,
+          "latencia_max": 3,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "sobrecarga": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "subtensao": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "TENSAO_FORA_DE_FAIXA": 5,
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        },
+        "anomalia_sutil": {
+          "detectados": 5,
+          "casos": 5,
+          "latencia_media": 1.0,
+          "latencia_max": 1,
+          "regras_que_detectaram": {
+            "COMPORTAMENTO_ANOMALO": 5
+          }
+        }
+      }
+    }
+  },
+  "calibracao": [
+    {
+      "contaminacao": 0.05,
+      "confirmacao": false,
+      "taxa_alarme_falso_pct": 12.07,
+      "aberturas_falsas_por_1000": 102.0,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.0
+    },
+    {
+      "contaminacao": 0.05,
+      "confirmacao": true,
+      "taxa_alarme_falso_pct": 9.13,
+      "aberturas_falsas_por_1000": 22.7,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.36
+    },
+    {
+      "contaminacao": 0.02,
+      "confirmacao": false,
+      "taxa_alarme_falso_pct": 6.33,
+      "aberturas_falsas_por_1000": 58.0,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.04
+    },
+    {
+      "contaminacao": 0.02,
+      "confirmacao": true,
+      "taxa_alarme_falso_pct": 3.4,
+      "aberturas_falsas_por_1000": 9.3,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.4
+    },
+    {
+      "contaminacao": 0.01,
+      "confirmacao": false,
+      "taxa_alarme_falso_pct": 4.0,
+      "aberturas_falsas_por_1000": 36.7,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.04
+    },
+    {
+      "contaminacao": 0.01,
+      "confirmacao": true,
+      "taxa_alarme_falso_pct": 1.4,
+      "aberturas_falsas_por_1000": 4.7,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.4
+    },
+    {
+      "contaminacao": 0.005,
+      "confirmacao": false,
+      "taxa_alarme_falso_pct": 2.47,
+      "aberturas_falsas_por_1000": 23.3,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.08
+    },
+    {
+      "contaminacao": 0.005,
+      "confirmacao": true,
+      "taxa_alarme_falso_pct": 0.6,
+      "aberturas_falsas_por_1000": 2.0,
+      "deteccao_pct": 100.0,
+      "latencia_media_geral": 2.44
+    }
+  ]
+}

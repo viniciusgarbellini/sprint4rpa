@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Guia de Troubleshooting - Motores de Inducao</title>
+<meta name="generator" content="Portal Tecnico de Motores - catalogo publico">
+</head>
+<body>
+<header>
+  <h1>Portal Tecnico de Motores Industriais</h1>
+  <nav>
+    <a href="/index.html">Catalogo</a> |
+    <a href="/suporte/troubleshooting.html">Guia de Troubleshooting</a>
+  </nav>
+</header>
+<main>
+  <h2>Guia de troubleshooting - motores de inducao trifasicos</h2>
+  <p>Referencia rapida para a primeira acao de manutencao apos a deteccao de um
+     desvio operacional. O campo <strong>codigo</strong> e a chave de integracao
+     com sistemas de monitoramento.</p>
+  <table class="troubleshooting">
+    <thead>
+      <tr><th>Codigo</th><th>Sintoma</th><th>Causas provaveis</th>
+          <th>Acoes iniciais recomendadas</th><th>Prioridade</th><th>Prazo alvo</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="codigo">SOBREAQUECIMENTO</td><td class="sintoma">Temperatura acima do limite de alarme</td><td class="causas">Sobrecarga mecanica; ventilacao obstruida; tensao desequilibrada; rolamento em fim de vida; temperatura ambiente elevada</td><td class="acoes">Reduzir carga para no maximo 100% da nominal; limpar tampa defletora e aletas; medir desequilibrio de tensao entre fases; termografar mancais; reavaliar em 1 turno</td><td class="prioridade">ALTA</td><td class="prazo">8 h</td></tr>
+      <tr><td class="codigo">VIBRACAO_EXCESSIVA</td><td class="sintoma">Vibracao global (RMS) fora da zona admissivel</td><td class="causas">Desalinhamento eixo-carga; desbalanceamento do rotor; folga na base e chumbadores; degradacao de rolamento; eixo empenado</td><td class="acoes">Executar analise espectral (1x, 2x e bandas de rolamento); conferir alinhamento a laser; reapertar chumbadores; programar troca de rolamento</td><td class="prioridade">ALTA</td><td class="prazo">24 h</td></tr>
+      <tr><td class="codigo">CORRENTE_ELEVADA</td><td class="sintoma">Corrente acima da nominal vezes o fator de servico</td><td class="causas">Sobrecarga do processo; rotor travado ou arrastando; barras de rotor quebradas; subtensao na alimentacao</td><td class="acoes">Conferir carga do processo; medir corrente nas 3 fases; ensaio de assinatura de corrente (MCSA); verificar tensao de alimentacao em carga</td><td class="prioridade">ALTA</td><td class="prazo">8 h</td></tr>
+      <tr><td class="codigo">TENSAO_FORA_DE_FAIXA</td><td class="sintoma">Tensao fora da faixa de tolerancia da IEC 60034-1 (zona A)</td><td class="causas">Queda de tensao no alimentador; TAP do transformador incorreto; carga desbalanceada no barramento</td><td class="acoes">Medir tensao no borne do motor sob carga; conferir TAP do transformador; avaliar bitola e comprimento do alimentador</td><td class="prioridade">MEDIA</td><td class="prazo">48 h</td></tr>
+      <tr><td class="codigo">COMPORTAMENTO_ANOMALO</td><td class="sintoma">Desvio estatistico do padrao historico do ativo (deteccao por modelo)</td><td class="causas">Mudanca de regime de processo; inicio de degradacao mecanica; falha ou deriva de sensor</td><td class="acoes">Confirmar mudanca de setpoint com a operacao; comparar com ativo gemeo da mesma area; validar a calibracao do sensor; aumentar a frequencia de coleta</td><td class="prioridade">MEDIA</td><td class="prazo">48 h</td></tr>
+      <tr><td class="codigo">BAIXO_RENDIMENTO</td><td class="sintoma">Rendimento declarado abaixo do minimo normativo IEC 60034-30 (IE3)</td><td class="causas">Motor de geracao anterior (IE1 ou IE2); rebobinamento fora de especificacao; aplicacao subdimensionada</td><td class="acoes">Avaliar substituicao por motor IE3 ou IE4; calcular payback pelo custo de energia; incluir no plano de eficiencia energetica</td><td class="prioridade">BAIXA</td><td class="prazo">720 h</td></tr>
+    </tbody>
+  </table>
+</main>
+<footer>
+  <p>Catalogo tecnico para integracao de sistemas de manutencao. Dados nominais
+     conforme IEC 60034-1, IEC 60034-30-1, IEC 60085 e ISO 10816-3.</p>
+</footer>
+</body>
+</html>

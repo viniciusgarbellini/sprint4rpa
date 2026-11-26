@@ -1,0 +1,17 @@
+== Ativo ↔ TAG ↔ Localização ==
+tag     | name                            | plant_code | plant_name       | area_code      | area_name                  
+--------+---------------------------------+------------+------------------+----------------+----------------------------
+MTR-001 | Motor Bomba Principal           | PLT-SP     | Planta Sao Paulo | A-BOMBAS       | Bombeamento                
+MTR-002 | Motor Compressor de Ar          | PLT-SP     | Planta Sao Paulo | A-COMPRESSORES | Casa de Compressores       
+MTR-003 | Motor Esteira Linha 2           | PLT-SP     | Planta Sao Paulo | A-ESTEIRAS     | Linha 2 - Conveyor         
+MTR-004 | Motor Exaustor Casa de Maquinas | PLT-SP     | Planta Sao Paulo | A-EXAUSTAO     | Casa de Maquinas - Exaustao
+MTR-005 | Motor Bomba de Utilidades       | PLT-CP     | Planta Campinas  | A-UTILIDADES   | Utilidades                 
+
+== Proveniência da extração da placa ==
+tag     | source_image      | ocr_confidence | extracted_by  | extracted_at                    
+--------+-------------------+----------------+---------------+---------------------------------
+MTR-001 | placa_MTR-001.png | 1.00           | nameplate_bot | 2026-11-26 04:36:25.115361+00:00
+MTR-002 | placa_MTR-002.png | 1.00           | nameplate_bot | 2026-11-26 04:36:25.200310+00:00
+MTR-003 | placa_MTR-003.png | 1.00           | nameplate_bot | 2026-11-26 04:36:25.269869+00:00
+MTR-004 | placa_MTR-004.png | 1.00           | nameplate_bot | 2026-11-26 04:36:25.348642+00:00
+MTR-005 | placa_MTR-005.png | 1.00           | nameplate_bot | 2026-11-26 04:36:25.419858+00:00

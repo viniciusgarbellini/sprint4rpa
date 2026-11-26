@@ -1,0 +1,73 @@
+{
+  "source": "iec60085_thermal_classes",
+  "category": "THERMAL_CLASS",
+  "source_url": "https://en.wikipedia.org/wiki/Insulation_system",
+  "mode": "live",
+  "fetched_at": "2026-11-26T04:56:12.698482+00:00",
+  "count": 9,
+  "records": [
+    {
+      "iec_class": "90",
+      "old_iec_class": "Y",
+      "nema_letter": null,
+      "max_hotspot_c": 90.0,
+      "typical_materials": "Unimpregnated paper, silk, cotton, vulcanized natural rubber, thermoplastics that soften above 90 °C"
+    },
+    {
+      "iec_class": "105",
+      "old_iec_class": "A",
+      "nema_letter": "A",
+      "max_hotspot_c": 105.0,
+      "typical_materials": "Organic materials such as cotton , silk , paper , some synthetic fibers"
+    },
+    {
+      "iec_class": "120",
+      "old_iec_class": "E",
+      "nema_letter": null,
+      "max_hotspot_c": 120.0,
+      "typical_materials": "Polyurethane, epoxy resins, polyethylene terephthalate, and other materials that have shown usable lifetime at this temperature"
+    },
+    {
+      "iec_class": "130",
+      "old_iec_class": "B",
+      "nema_letter": "B",
+      "max_hotspot_c": 130.0,
+      "typical_materials": "Inorganic materials such as mica, glass fibers, asbestos , with high-temperature binders, or others with usable lifetime at this temperature"
+    },
+    {
+      "iec_class": "155",
+      "old_iec_class": "F",
+      "nema_letter": "F",
+      "max_hotspot_c": 155.0,
+      "typical_materials": "Class 130 materials with binders stable at the higher temperature, or other materials with usable lifetime at this temperature"
+    },
+    {
+      "iec_class": "180",
+      "old_iec_class": "H",
+      "nema_letter": "H",
+      "max_hotspot_c": 180.0,
+      "typical_materials": "Silicone elastomers, and Class 130 inorganic materials with high-temperature binders, or other materials with usable lifetime at this temperature"
+    },
+    {
+      "iec_class": "200",
+      "old_iec_class": "N",
+      "nema_letter": "N",
+      "max_hotspot_c": 200.0,
+      "typical_materials": "As for Class B, and including teflon"
+    },
+    {
+      "iec_class": "220",
+      "old_iec_class": "R",
+      "nema_letter": "R",
+      "max_hotspot_c": 220.0,
+      "typical_materials": "As for IEC class 200"
+    },
+    {
+      "iec_class": "250",
+      "old_iec_class": null,
+      "nema_letter": null,
+      "max_hotspot_c": 250.0,
+      "typical_materials": "As for IEC class 200. Further IEC classes designated numerically at 25 °C increments."
+    }
+  ]
+}

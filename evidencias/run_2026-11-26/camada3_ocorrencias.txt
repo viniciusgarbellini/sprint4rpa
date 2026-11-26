@@ -1,0 +1,33 @@
+== Painel de saúde ==
+tag     | name                            | health_status   | open_critical | open_alerta | open_info | open_work_orders | health_reason                                               
+--------+---------------------------------+-----------------+---------------+-------------+-----------+------------------+-------------------------------------------------------------
+MTR-001 | Motor Bomba Principal           | OPERACAO_NORMAL | 0             | 0           | 0         | 0                | Todas as métricas dentro dos limites técnicos e do baseline.
+MTR-002 | Motor Compressor de Ar          | OPERACAO_NORMAL | 0             | 0           | 0         | 0                | Todas as métricas dentro dos limites técnicos e do baseline.
+MTR-003 | Motor Esteira Linha 2           | OPERACAO_NORMAL | 0             | 0           | 1         | 0                | Todas as métricas dentro dos limites técnicos e do baseline.
+MTR-004 | Motor Exaustor Casa de Maquinas | OPERACAO_NORMAL | 0             | 0           | 0         | 0                | Todas as métricas dentro dos limites técnicos e do baseline.
+MTR-005 | Motor Bomba de Utilidades       | OPERACAO_NORMAL | 0             | 0           | 0         | 0                | Todas as métricas dentro dos limites técnicos e do baseline.
+
+== Ocorrências (log histórico) ==
+id | asset_tag | rule_code             | severity | source | status | confirmations | detected_at                      | acknowledged_by | acknowledged_at                  | closed_at                        | closed_by | message                                                               
+---+-----------+-----------------------+----------+--------+--------+---------------+----------------------------------+-----------------+----------------------------------+----------------------------------+-----------+-----------------------------------------------------------------------
+8  | MTR-004   | COMPORTAMENTO_ANOMALO | ALERTA   | ML     | CLOSED | 3             | 2026-11-26 04:51:03.231913+00:00 | operador        | 2026-11-26 04:51:14.144427+00:00 | 2026-11-26 04:52:56.817086+00:00 | event_bot | Comportamento fora do padrão histórico do ativo — maior desvio em vol…
+7  | MTR-004   | TENSAO_FORA_DE_FAIXA  | ALERTA   | RULE   | CLOSED | 3             | 2026-11-26 04:51:03.231913+00:00 | operador        | 2026-11-26 04:51:14.176316+00:00 | 2026-11-26 04:52:56.817086+00:00 | event_bot | Tensão 380 V abaixo da faixa admissível (396–484 V, ±10%).            
+6  | MTR-005   | COMPORTAMENTO_ANOMALO | ALERTA   | ML     | CLOSED | 2             | 2026-11-26 04:47:45.204289+00:00 | operador        | 2026-11-26 04:47:58.330848+00:00 | 2026-11-26 04:49:59.434864+00:00 | event_bot | Comportamento fora do padrão histórico do ativo — maior desvio em rpm…
+5  | MTR-002   | VIBRACAO_EXCESSIVA    | CRITICO  | RULE   | CLOSED | 3             | 2026-11-26 04:44:48.181797+00:00 | operador        | 2026-11-26 04:45:09.903260+00:00 | 2026-11-26 04:47:00.023327+00:00 | event_bot | Vibração 8.89 mm/s na zona de dano (> 7.10 mm/s).                     
+4  | MTR-002   | COMPORTAMENTO_ANOMALO | ALERTA   | ML     | CLOSED | 2             | 2026-11-26 04:44:33.179056+00:00 | operador        | 2026-11-26 04:44:44.490780+00:00 | 2026-11-26 04:47:00.023327+00:00 | event_bot | Comportamento fora do padrão histórico do ativo — maior desvio em vib…
+2  | MTR-001   | SOBREAQUECIMENTO      | CRITICO  | RULE   | CLOSED | 3             | 2026-11-26 04:41:30.157050+00:00 | operador        | 2026-11-26 04:41:44.106718+00:00 | 2026-11-26 04:43:47.473025+00:00 | event_bot | Temperatura 111.1 °C atingiu o limite de desligamento do fabricante (…
+3  | MTR-001   | COMPORTAMENTO_ANOMALO | ALERTA   | ML     | CLOSED | 3             | 2026-11-26 04:41:30.157050+00:00 | operador        | 2026-11-26 04:41:44.134231+00:00 | 2026-11-26 04:43:47.473025+00:00 | event_bot | Comportamento fora do padrão histórico do ativo — maior desvio em tem…
+1  | MTR-003   | BAIXO_RENDIMENTO      | INFO     | RULE   | OPEN   | 3             | 2026-11-26 04:30:00+00:00        |                 |                                  |                                  |           | Rendimento declarado 92.4% abaixo do mínimo IE3 de 93.6% para 22.00 k…
+
+== Transições automáticas de status ==
+asset_tag | previous_status    | new_status         | reason                                                             | changed_by | changed_at                      
+----------+--------------------+--------------------+--------------------------------------------------------------------+------------+---------------------------------
+MTR-004   | ALERTA             | OPERACAO_NORMAL    | Todas as métricas dentro dos limites técnicos e do baseline.       | event_bot  | 2026-11-26 04:52:56.879952+00:00
+MTR-004   | OPERACAO_NORMAL    | ALERTA             | 2 desvio(s) em alerta: COMPORTAMENTO_ANOMALO; TENSAO_FORA_DE_FAIXA | event_bot  | 2026-11-26 04:51:12.926588+00:00
+MTR-005   | ALERTA             | OPERACAO_NORMAL    | Todas as métricas dentro dos limites técnicos e do baseline.       | event_bot  | 2026-11-26 04:49:59.490153+00:00
+MTR-005   | OPERACAO_NORMAL    | ALERTA             | 1 desvio(s) em alerta: COMPORTAMENTO_ANOMALO                       | event_bot  | 2026-11-26 04:47:57.705115+00:00
+MTR-002   | CRITICO_MANUTENCAO | OPERACAO_NORMAL    | Todas as métricas dentro dos limites técnicos e do baseline.       | event_bot  | 2026-11-26 04:47:00.077484+00:00
+MTR-002   | ALERTA             | CRITICO_MANUTENCAO | 1 ocorrência(s) crítica(s): VIBRACAO_EXCESSIVA                     | event_bot  | 2026-11-26 04:45:07.606756+00:00
+MTR-002   | OPERACAO_NORMAL    | ALERTA             | 1 desvio(s) em alerta: COMPORTAMENTO_ANOMALO                       | event_bot  | 2026-11-26 04:44:42.397475+00:00
+MTR-001   | CRITICO_MANUTENCAO | OPERACAO_NORMAL    | Todas as métricas dentro dos limites técnicos e do baseline.       | event_bot  | 2026-11-26 04:43:47.532732+00:00
+MTR-001   | OPERACAO_NORMAL    | CRITICO_MANUTENCAO | 1 ocorrência(s) crítica(s): SOBREAQUECIMENTO                       | event_bot  | 2026-11-26 04:41:41.518801+00:00

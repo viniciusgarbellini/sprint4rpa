@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Ambiente (segredos)
+.env
+
+# Runtime (gerado pelas RPAs; as evidências versionadas ficam em evidencias/)
+logs/
+reports/
+data/drop/
+data/archive/
+data/manual/
+data/nameplates_drop/
+data/nameplates_archive/
+data/outbox/
+
+# IMPORTANTE: NÃO ignorados de propósito
+#   data/external/      → JSON/CSV + manifesto gerados pelo scraping (evidência)
+#   data/fixtures/      → snapshots das páginas coletadas (modo offline)
+#   data/associations/  → layout da planta lido pela RPA de associação
+#   evidencias/         → saídas reais das execuções (documentação da Sprint 4)
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

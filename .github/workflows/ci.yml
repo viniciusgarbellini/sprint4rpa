@@ -1,0 +1,80 @@
+# Integração contínua (Sprint 4): a cada push/PR, lint + testes + benchmark,
+# e um teste de integração real contra PostgreSQL 16 (migrations + seed + ciclo).
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  qualidade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lint (ruff)
+        run: ruff check src tests services
+      - name: Testes unitários (sem banco e sem rede)
+        run: pytest
+      - name: Benchmark do detector
+        run: PYTHONPATH=src python -m digitaltwin.main benchmark
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark
+          path: evidencias/benchmark/
+
+  integracao:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: rpa_assets
+          POSTGRES_USER: rpa
+          POSTGRES_PASSWORD: rpa_secret_change_me
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U rpa -d rpa_assets"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      PYTHONPATH: src
+      SCRAPING_MODE: offline
+      PORTAL_BASE_URL: http://portal:8000
+      LOG_FORMAT: text
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Migrations (duas vezes — idempotência)
+        run: python -m digitaltwin.main init && python -m digitaltwin.main init
+      - name: Seed (cadastro via RPAs + histórico + scraping offline + ciclo)
+        run: python -m digitaltwin.main seed
+      - name: Ocorrência crítica ponta a ponta (sem simulador)
+        run: |
+          python -m digitaltwin.main anomaly MTR-001 critico
+          python - <<'PY'
+          from digitaltwin.repository import Repository
+          r = Repository()
+          assert r.current_health("MTR-001") == "CRITICO_MANUTENCAO"
+          assert r.work_orders(status=["ABERTA"], tag="MTR-001"), "OS não foi aberta"
+          print("OK: alerta crítico → status crítico → OS aberta")
+          PY
+      - name: Normalização automática
+        run: |
+          python -m digitaltwin.main normalize MTR-001
+          python - <<'PY'
+          from digitaltwin.repository import Repository
+          assert Repository().current_health("MTR-001") == "OPERACAO_NORMAL"
+          print("OK: condição normalizou → status voltou a normal")
+          PY
+      - name: Interface (todas as páginas, todos os papéis)
+        run: DT_INTEGRATION=1 pytest tests/test_interface_integration.py
+      - name: Relatório e evidências
+        run: python -m digitaltwin.main report && python -m digitaltwin.main evidence

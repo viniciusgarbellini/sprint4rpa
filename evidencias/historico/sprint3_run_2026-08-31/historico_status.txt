@@ -1,0 +1,3 @@
+asset_tag | previous_status | new_status         | reason                                                                             | changed_by | changed_at                      
+----------+-----------------+--------------------+------------------------------------------------------------------------------------+------------+---------------------------------
+MTR-002   | OPERACAO_NORMAL | CRITICO_MANUTENCAO | 3 ocorrência(s) crítica(s): CORRENTE_ELEVADA; SOBREAQUECIMENTO; VIBRACAO_EXCESSIVA | event_bot  | 2026-08-31 11:18:27.900561+00:00

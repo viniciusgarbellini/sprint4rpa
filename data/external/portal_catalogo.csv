@@ -1,0 +1,6 @@
+﻿model,manufacturer,product_line,rated_power_kw,rated_voltage_v,rated_current_a,rated_rpm,poles,frequency_hz,insulation_class,ip_rating,service_factor,efficiency_pct,ie_class,temp_alarm_c,temp_trip_c,vibration_alert_mm_s,vibration_critical_mm_s,voltage_tolerance_pct,overload_pct,vibration_criteria,source_url
+W22 IR3,WEG,W22 Motor Trifasico IR3 Premium,75.0,440.0,130.0,3550,2,60,F,IP55,1.15,95.4,IE3,80.0,95.0,4.5,7.1,10.0,15.0,Grupo 2 (15-300 kW) - montagem flexivel,http://localhost:8000/modelos/w22-ir3.html
+GA-160,Atlas Copco,Acionamento de compressor de parafuso GA-160,160.0,440.0,280.0,1780,4,60,F,IP55,1.15,96.2,IE4,85.0,100.0,4.5,7.1,10.0,15.0,Grupo 2 (15-300 kW) - montagem flexivel,http://localhost:8000/modelos/ga-160.html
+SIMOTICS GP,Siemens,SIMOTICS GP 1LE1 General Purpose,22.0,380.0,42.0,1750,4,60,F,IP55,1.15,92.4,IE2,80.0,95.0,4.5,7.1,10.0,15.0,Grupo 2 (15-300 kW) - montagem flexivel,http://localhost:8000/modelos/simotics-gp.html
+W22 IR4,WEG,W22 Motor Trifasico IR4 Super Premium,45.0,440.0,80.0,1185,6,60,H,IP55,1.15,95.1,IE4,85.0,100.0,4.5,7.1,10.0,15.0,Grupo 2 (15-300 kW) - montagem flexivel,http://localhost:8000/modelos/w22-ir4.html
+M3BP 200,ABB,Process performance motor M3BP 200,30.0,400.0,55.0,1470,4,50,F,IP55,1.15,93.9,IE3,80.0,95.0,4.5,7.1,10.0,15.0,Grupo 2 (15-300 kW) - montagem flexivel,http://localhost:8000/modelos/m3bp-200.html

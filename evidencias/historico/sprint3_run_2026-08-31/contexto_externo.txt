@@ -1,0 +1,39 @@
+== Frescor da coleta externa (web scraping) ==
+tabela                | registros | ultima_coleta                    | modo
+----------------------+-----------+----------------------------------+-----
+thermal_classes       | 9         | 2026-08-31 11:24:35.842138+00:00 | live
+efficiency_curve      | 156       | 2026-08-31 11:24:36.800784+00:00 | live
+motor_catalog         | 5         | 2026-08-31 11:24:42.700713+00:00 | live
+troubleshooting_guide | 6         | 2026-08-31 11:24:43.712814+00:00 | live
+
+== Catálogo do fabricante (limites operacionais) ==
+model       | manufacturer | rated_power_kw | poles | frequency_hz | insulation_class | efficiency_pct | ie_class | temp_alarm_c | temp_trip_c | vibration_alert_mm_s | vibration_critical_mm_s | source_url                                  | scrape_mode | scraped_at                      
+------------+--------------+----------------+-------+--------------+------------------+----------------+----------+--------------+-------------+----------------------+-------------------------+---------------------------------------------+-------------+---------------------------------
+GA-160      | Atlas Copco  | 160.00         | 4     | 60           | F                | 96.20          | IE4      | 85.0         | 100.0       | 4.50                 | 7.10                    | http://portal:8000/modelos/ga-160.html      | live        | 2026-08-31 11:24:39.705328+00:00
+M3BP 200    | ABB          | 30.00          | 4     | 50           | F                | 93.90          | IE3      | 80.0         | 95.0        | 4.50                 | 7.10                    | http://portal:8000/modelos/m3bp-200.html    | live        | 2026-08-31 11:24:42.700713+00:00
+SIMOTICS GP | Siemens      | 22.00          | 4     | 60           | F                | 92.40          | IE2      | 80.0         | 95.0        | 4.50                 | 7.10                    | http://portal:8000/modelos/simotics-gp.html | live        | 2026-08-31 11:24:40.702742+00:00
+W22 IR3     | WEG          | 75.00          | 2     | 60           | F                | 95.40          | IE3      | 80.0         | 95.0        | 4.50                 | 7.10                    | http://portal:8000/modelos/w22-ir3.html     | live        | 2026-08-31 11:24:38.743367+00:00
+W22 IR4     | WEG          | 45.00          | 6     | 60           | H                | 95.10          | IE4      | 85.0         | 100.0       | 4.50                 | 7.10                    | http://portal:8000/modelos/w22-ir4.html     | live        | 2026-08-31 11:24:41.702360+00:00
+
+== Classes térmicas de isolamento (IEC 60085) ==
+iec_class | old_iec_class | nema_letter | max_hotspot_c | source_url                                      | scrape_mode | scraped_at                      
+----------+---------------+-------------+---------------+-------------------------------------------------+-------------+---------------------------------
+90        | Y             | None        | 90.0          | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+105       | A             | A           | 105.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+120       | E             | None        | 120.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+130       | B             | B           | 130.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+155       | F             | F           | 155.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+180       | H             | H           | 180.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+200       | N             | N           | 200.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+220       | R             | R           | 220.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+250       | None          | None        | 250.0         | https://en.wikipedia.org/wiki/Insulation_system | live        | 2026-08-31 11:24:35.842138+00:00
+
+== Guia de troubleshooting (apoio à decisão) ==
+code                  | symptom                                                               | priority | target_hours
+----------------------+-----------------------------------------------------------------------+----------+-------------
+BAIXO_RENDIMENTO      | Rendimento declarado abaixo do minimo normativo IEC 60034-30 (IE3)    | BAIXA    | 720         
+COMPORTAMENTO_ANOMALO | Desvio estatistico do padrao historico do ativo (deteccao por modelo) | MEDIA    | 48          
+CORRENTE_ELEVADA      | Corrente acima da nominal vezes o fator de servico                    | ALTA     | 8           
+SOBREAQUECIMENTO      | Temperatura acima do limite de alarme                                 | ALTA     | 8           
+TENSAO_FORA_DE_FAIXA  | Tensao fora da faixa de tolerancia da IEC 60034-1 (zona A)            | MEDIA    | 48          
+VIBRACAO_EXCESSIVA    | Vibracao global (RMS) fora da zona admissivel                         | ALTA     | 24          

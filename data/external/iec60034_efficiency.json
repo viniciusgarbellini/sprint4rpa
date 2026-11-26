@@ -1,0 +1,1102 @@
+{
+  "source": "iec60034_efficiency",
+  "category": "EFFICIENCY",
+  "source_url": "https://en.wikipedia.org/wiki/Premium_efficiency",
+  "mode": "live",
+  "fetched_at": "2026-11-26T04:56:13.101807+00:00",
+  "count": 156,
+  "records": [
+    {
+      "power_kw": 0.75,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 80.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 0.75,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 77.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 0.75,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 82.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 0.75,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 85.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 0.75,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 78.9,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 0.75,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 82.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.1,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 82.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.1,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 84.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.1,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 84.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.1,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 86.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.1,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 81.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.1,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 87.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.5,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 84.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.5,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 85.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.5,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 85.3,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.5,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 86.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.5,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 82.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 1.5,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 88.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 2.2,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 85.9,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 2.2,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 86.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 2.2,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 86.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 2.2,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 89.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 2.2,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 84.3,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 2.2,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 89.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 3.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 87.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 3.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 87.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 3.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 85.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 3.7,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 88.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 3.7,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 89.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 3.7,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 89.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 4.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 88.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 4.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 88.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 4.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 86.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 5.5,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 89.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 5.5,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 89.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 5.5,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 89.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 5.5,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 5.5,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 88.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 5.5,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 7.5,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 90.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 7.5,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 90.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 7.5,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 90.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 7.5,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 7.5,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 89.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 7.5,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 11.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 91.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 11.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 90.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 11.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 91.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 11.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 92.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 11.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 90.3,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 11.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 15.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 91.9,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 15.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 15.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 92.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 15.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 15.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 91.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 15.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 18.5,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 92.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 18.5,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 18.5,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 92.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 18.5,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 18.5,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 18.5,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 22.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 92.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 22.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 91.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 22.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 22.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 22.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 92.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 22.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 30.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.3,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 30.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 92.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 30.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 30.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 30.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 92.9,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 30.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 37.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 37.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 37.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.9,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 37.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 37.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.3,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 37.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 45.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 45.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 45.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 45.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 45.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 93.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 45.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 55.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.3,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 55.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 93.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 55.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 55.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 55.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 55.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.5,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 75.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.7,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 75.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 94.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 75.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 75.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 75.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 75.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 90.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 90.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 90.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 90.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 90.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 94.9,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 90.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 110.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 110.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 110.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 110.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 110.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.1,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 110.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 132.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 132.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 132.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 150.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.4,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 150.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 150.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 160.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 160.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 160.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.6,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 185.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 185.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 185.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 200.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 200.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 96.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 200.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 220.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 220.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 220.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 96.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 220.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 220.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 220.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 250.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 250.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 250.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 96.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 250.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 250.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 250.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 300.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 300.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 300.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 96.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 300.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 300.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 300.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 330.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 330.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 330.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 96.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 330.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 330.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 330.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 375.0,
+      "poles": 2,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 375.0,
+      "poles": 2,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 375.0,
+      "poles": 4,
+      "frequency_hz": 50,
+      "efficiency_pct": 96.0,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 375.0,
+      "poles": 4,
+      "frequency_hz": 60,
+      "efficiency_pct": 96.2,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 375.0,
+      "poles": 6,
+      "frequency_hz": 50,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    },
+    {
+      "power_kw": 375.0,
+      "poles": 6,
+      "frequency_hz": 60,
+      "efficiency_pct": 95.8,
+      "standard": "IEC 60034-30 / IE3"
+    }
+  ]
+}

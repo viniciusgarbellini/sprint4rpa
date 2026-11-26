@@ -1,0 +1,22 @@
+# Dependências fixadas (lock) para build reprodutível em Docker — Python 3.12.
+# Mesmas versões validadas nas Sprints 1–3; as abstratas estão em pyproject.toml.
+psycopg[binary]==3.2.3
+pydantic==2.9.2
+pydantic-settings==2.6.1
+loguru==0.7.2
+apscheduler==3.10.4
+requests==2.32.3
+beautifulsoup4==4.12.3
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.5.2
+streamlit==1.40.2
+plotly==5.24.1
+tenacity==9.0.0
+pillow==11.0.0
+openpyxl==3.1.5
+# Testes (os testes dos simuladores usam FastAPI TestClient)
+pytest==8.3.3
+fastapi==0.115.5
+httpx==0.27.2
+ruff==0.8.1
